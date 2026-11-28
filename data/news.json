@@ -1,5 +1,19 @@
 [
   {
+    "id": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5RcG9Fczc1ZWNRRUNzRno5LTJYUVZIbHdIdXcyTThIU3VrUVh6OXlxV1NQa210UzJrWjl5a1plQUFDZw?oc=5",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5RcG9Fczc1ZWNRRUNzRno5LTJYUVZIbHdIdXcyTThIU3VrUVh6OXlxV1NQa210UzJrWjl5a1plQUFDZw?oc=5",
+    "title": "- shield.ai",
+    "title_ja": "- シールド.ai",
+    "source": "Shield AI",
+    "language": "en",
+    "publishedAt": "2026-11-28T11:41:53+00:00",
+    "category": "技術",
+    "summary": "shield.ai",
+    "summary_ja": "シールド.ai",
+    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5RcG9Fczc1ZWNRRUNzRno5LTJYUVZIbHdIdXcyTThIU3VrUVh6OXlxV1NQa210UzJrWjl5a1plQUFDZw?oc=5",
+    "isSample": false
+  },
+  {
     "id": "https://www.navalnews.com/naval-news/2026/11/stark-vanta-24-usv-baltic-undersea-security/",
     "articleUrl": "https://www.navalnews.com/naval-news/2026/11/stark-vanta-24-usv-baltic-undersea-security/",
     "title": "Stark Unveils Vanta 24 USV to Bolster Baltic Undersea Security",
@@ -25,20 +39,6 @@
     "summary": "県内造船の増強、国に支援要望大分県、官民420億円投資で建造能力5割増へ | 造船・舶用 | ニュース 海事プレスONLINE",
     "summary_ja": "県内造船の増強、国に支援要望大分県、官民420億円投資で建造能力5割増へ | 造船・舶用 | ニュース 海事プレスONLINE",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RbXhlS0xsWDBUMzZHYnYtN0FSWWY2MEQ2S3Izdk1OM0hpa0UyNmRSSXNTTlJsdmFDTFNsTk05bXFiWFZ3Q2drb3JTRTFIN3o1dzFkdHZZVVBCNThDT3ZvaWxteDFoVVpRVW5CZA?oc=5",
-    "isSample": false
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdmZrdTZLMlRrUGgydnVWazlZdlhaRmN2VlJzcjM0ZTcxY3ZUUS03QVVNYnNnVGoyOS1CQV90eFhfaWVBcGtxczhFMUpUaXVfNzlleERrZVgwN2RacTkyUHV1YzdlX1hFYVVrY2c1WWZNc3NhcDJ4V1F0R19sbVFSNUhrMW1pajNVLUVHcVlwbTZPeFVsX2g3SDhwSGRCa2tNZnpieE5sbk0xbkE3S3BiQVhxakdPdmMtM1JWR3ZjNURKZUtD?oc=5",
-    "articleUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdmZrdTZLMlRrUGgydnVWazlZdlhaRmN2VlJzcjM0ZTcxY3ZUUS03QVVNYnNnVGoyOS1CQV90eFhfaWVBcGtxczhFMUpUaXVfNzlleERrZVgwN2RacTkyUHV1YzdlX1hFYVVrY2c1WWZNc3NhcDJ4V1F0R19sbVFSNUhrMW1pajNVLUVHcVlwbTZPeFVsX2g3SDhwSGRCa2tNZnpieE5sbk0xbkE3S3BiQVhxakdPdmMtM1JWR3ZjNURKZUtD?oc=5",
-    "title": "Commercial Aircraft in Spain - Airbus",
-    "title_ja": "スペインの民間航空機 - エアバス",
-    "source": "Airbus Defence and Space",
-    "language": "en",
-    "publishedAt": "2026-11-27T21:24:47+00:00",
-    "category": "航空防衛",
-    "summary": "Commercial Aircraft in Spain Airbus",
-    "summary_ja": "スペインの民間航空機 Airbus",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdmZrdTZLMlRrUGgydnVWazlZdlhaRmN2VlJzcjM0ZTcxY3ZUUS03QVVNYnNnVGoyOS1CQV90eFhfaWVBcGtxczhFMUpUaXVfNzlleERrZVgwN2RacTkyUHV1YzdlX1hFYVVrY2c1WWZNc3NhcDJ4V1F0R19sbVFSNUhrMW1pajNVLUVHcVlwbTZPeFVsX2g3SDhwSGRCa2tNZnpieE5sbk0xbkE3S3BiQVhxakdPdmMtM1JWR3ZjNURKZUtD?oc=5",
     "isSample": false
   },
   {
@@ -364,20 +364,6 @@
     "isSample": false
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NdWhyX3JlZThXZXRpdWNBMV9RQnhVMTR5SGlnbXc1dU1UTkNLTFJqYlVqRl9JWlMtT0JjSWYwNXN3dGcyT3B1UllDbVJRcENCczVRUEF6ZGVXelRlS2NHYVJkX1h1cnBibFdWRDYtMUE1VE5L?oc=5",
-    "articleUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NdWhyX3JlZThXZXRpdWNBMV9RQnhVMTR5SGlnbXc1dU1UTkNLTFJqYlVqRl9JWlMtT0JjSWYwNXN3dGcyT3B1UllDbVJRcENCczVRUEF6ZGVXelRlS2NHYVJkX1h1cnBibFdWRDYtMUE1VE5L?oc=5",
-    "title": "政府が「アウトリーチ・チーム」発足、標的企業へ先手のサイバー防衛 - BigGo ファイナンス",
-    "title_ja": "政府が「アウトリーチ・チーム」発足、標的企業へ先手のサイバー防衛 - BigGo ファイナンス",
-    "source": "宇宙・サイバー防衛",
-    "language": "ja",
-    "publishedAt": "2026-11-27T02:05:00+00:00",
-    "category": "サイバー",
-    "summary": "政府が「アウトリーチ・チーム」発足、標的企業へ先手のサイバー防衛 BigGo ファイナンス",
-    "summary_ja": "政府が「アウトリーチ・チーム」発足、標的企業へ先手のサイバー防衛 BigGo ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NdWhyX3JlZThXZXRpdWNBMV9RQnhVMTR5SGlnbXc1dU1UTkNLTFJqYlVqRl9JWlMtT0JjSWYwNXN3dGcyT3B1UllDbVJRcENCczVRUEF6ZGVXelRlS2NHYVJkX1h1cnBibFdWRDYtMUE1VE5L?oc=5",
-    "isSample": false
-  },
-  {
     "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE91Ml9KMFVoVDhXNGNQUEFHWGloXzd4elY5WHVUSUZXMDcwOU9mZ28zQ2ZURFFNVlNkT3NfNW1IWjhjc2EyQ2RzTjJtVWpIRHJhdTJZWmt0aw?oc=5",
     "articleUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE91Ml9KMFVoVDhXNGNQUEFHWGloXzd4elY5WHVUSUZXMDcwOU9mZ28zQ2ZURFFNVlNkT3NfNW1IWjhjc2EyQ2RzTjJtVWpIRHJhdTJZWmt0aw?oc=5",
     "title": "テラドローンが買い気配､ドローンとGCSを防衛装備庁に納品 - 四季報オンライン",
@@ -499,7 +485,7 @@
     "publishedAt": "2026-11-26T14:48:32+00:00",
     "category": "海上防衛",
     "summary": "The following is the Nov. 19, 2026, Government Accountability Office report, DOD Munitions: Planning and Leadership Needed to Address Persistent Shortages. The report was submitted to the House of Representative’s Committee on Armed Services. From the Report A key part of military readiness is having a reliable supply of munitions, including bombs, missiles, and torpedoes. But the Department of Defense has faced persistent munitions shortages. The 2026 conflict with Iran only reinforced the challenges with the munitions inventory. DOD has taken steps toward increasing its inventory, but could do more. For example, DOD doesn’t have an overarching plan that identifies",
-    "summary_ja": "以下は、2026 年 11 月 19 日の政府会計検査院報告書、国防総省軍需品: 持続的な不足に対処するために必要な計画とリーダーシップです。 The report was submitted to the House of Representative’s Committee on Armed Services. From the Report A key part of military re",
+    "summary_ja": "以下は、2026 年 11 月 19 日の政府会計検査院報告書、国防総省軍需品: 持続的な不足に対処するために必要な計画とリーダーシップです。この報告書は下院軍事委員会に提出された。報告書より 軍事的備えの重要な部分は、爆弾、ミサイル、魚雷などの弾薬を確実に供給できるようにすることです。しかし国防総省は慢性的な軍需品不足に直面している。 2026年のイランとの紛争は、軍需品の在庫に関する課題をさら",
     "url": "https://news.usni.org/2026/11/26/gao-on-how-the-defense-department-can-address-munitions-shortages",
     "isSample": false
   },
@@ -507,7 +493,7 @@
     "id": "https://www.navalnews.com/naval-news/2026/11/uk-mod-awards-babcock-record-8-7b-gateway-submarine-support-deal/",
     "articleUrl": "https://www.navalnews.com/naval-news/2026/11/uk-mod-awards-babcock-record-8-7b-gateway-submarine-support-deal/",
     "title": "UK MOD Awards Babcock Record £8.7B ‘Gateway’ Submarine Support Deal",
-    "title_ja": "UK MOD Awards Babcock Record £8.7B ‘Gateway’ Submarine Support Deal",
+    "title_ja": "英国防衛省がバブコック記録となる87億ポンドの「ゲートウェイ」潜水艦支援契約を受賞",
     "source": "Naval News",
     "language": "en",
     "publishedAt": "2026-11-26T14:09:34+00:00",
@@ -529,20 +515,6 @@
     "summary": "Information for former Armed Forces personnel, families and employers about Strategic Reserve liability, contact with Defence and proposed changes to reserve terms.",
     "summary_ja": "元軍人、家族、雇用主向けの戦略予備軍の責任、国防省との連絡、予備軍の条件変更提案に関する情報。",
     "url": "https://www.gov.uk/government/publications/the-strategic-reserve",
-    "isSample": false
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNlV4YVh3ZFpCR05tMk5NVW1aeE5tajB0WWVkOGVGSFl6elNubU04ZC02UTJPVWI4ZmRyMER3d0g0bUhzdkVpSlQzLVhFWl9QQmQ5ZjA1bklVRERLXzFyYXczTXJTMGxmcWpTRGp4LUJjMlBxTGIzN192YzRiRDhyRW9PWmdIbHM2?oc=5",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNlV4YVh3ZFpCR05tMk5NVW1aeE5tajB0WWVkOGVGSFl6elNubU04ZC02UTJPVWI4ZmRyMER3d0g0bUhzdkVpSlQzLVhFWl9QQmQ5ZjA1bklVRERLXzFyYXczTXJTMGxmcWpTRGp4LUJjMlBxTGIzN192YzRiRDhyRW9PWmdIbHM2?oc=5",
-    "title": "Saab Acquires American Maritime Autonomy Specialist - Navy Leaders",
-    "title_ja": "サーブ、アメリカの海洋自治スペシャリスト - 海軍指導者を買収",
-    "source": "Navy Leaders",
-    "language": "en",
-    "publishedAt": "2026-11-26T10:59:54+00:00",
-    "category": "海上防衛",
-    "summary": "Saab Acquires American Maritime Autonomy Specialist Navy Leaders",
-    "summary_ja": "サーブ、アメリカの海洋自治のスペシャリストであるネイビー・リーダーズを買収",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNlV4YVh3ZFpCR05tMk5NVW1aeE5tajB0WWVkOGVGSFl6elNubU04ZC02UTJPVWI4ZmRyMER3d0g0bUhzdkVpSlQzLVhFWl9QQmQ5ZjA1bklVRERLXzFyYXczTXJTMGxmcWpTRGp4LUJjMlBxTGIzN192YzRiRDhyRW9PWmdIbHM2?oc=5",
     "isSample": false
   },
   {
@@ -686,17 +658,17 @@
     "isSample": false
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWFJncnN1U1FsemVldll4OFNIajB0RWlHTHRiUlJSZWY4VFR2S3ZiRXN1cnZZWC0xZ1FwRWZmWi1oLUcwb3pHRy1OeWpVQnE0NW1yY3RXWjZocEJKZVNyTFI1NU1sbzMxaDE3UjFQazRHWDh0cXQzdG56UkFpQ2tuQzlvQXB2YWRl?oc=5",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWFJncnN1U1FsemVldll4OFNIajB0RWlHTHRiUlJSZWY4VFR2S3ZiRXN1cnZZWC0xZ1FwRWZmWi1oLUcwb3pHRy1OeWpVQnE0NW1yY3RXWjZocEJKZVNyTFI1NU1sbzMxaDE3UjFQazRHWDh0cXQzdG56UkFpQ2tuQzlvQXB2YWRl?oc=5",
-    "title": "防衛費「50兆円」か「70〜80兆円」か 財源の壁と装備・人手不足をめぐり議論（ABEMA TIMES） - Yahoo!ニュース",
-    "title_ja": "防衛費「50兆円」か「70〜80兆円」か 財源の壁と装備・人手不足をめぐり議論（ABEMA TIMES） - Yahoo!ニュース",
+    "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMGlOcUVOa1VjYWdHN3gtSEd0SW1DWEVIM2pmRTJtM1d5NlBuak40azRBU3pUZXBLRmJJd2RjcDhXMllJTk5OZ2w4Y19iTllqaXdPdy1oRm9JS1V4UHFMaWdpZlVlTTMtSXFTdUFwSVdrTGVfY2RlTEE1SlQza212aHNibXVpMzlHaEZNSHZicw?oc=5",
+    "articleUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMGlOcUVOa1VjYWdHN3gtSEd0SW1DWEVIM2pmRTJtM1d5NlBuak40azRBU3pUZXBLRmJJd2RjcDhXMllJTk5OZ2w4Y19iTllqaXdPdy1oRm9JS1V4UHFMaWdpZlVlTTMtSXFTdUFwSVdrTGVfY2RlTEE1SlQza212aHNibXVpMzlHaEZNSHZicw?oc=5",
+    "title": "防衛費「50兆円」か「70〜80兆円」か 財源の壁と装備・人手不足をめぐり議論（ABEMA TIMES） - ｄメニューニュース",
+    "title_ja": "防衛費「50兆円」か「70〜80兆円」か 財源の壁と装備・人手不足をめぐり議論（ABEMA TIMES） - ｄメニューニュース",
     "source": "宇宙・サイバー防衛",
     "language": "ja",
-    "publishedAt": "2026-11-26T02:00:37+00:00",
+    "publishedAt": "2026-11-26T02:00:00+00:00",
     "category": "宇宙",
-    "summary": "防衛費「50兆円」か「70〜80兆円」か 財源の壁と装備・人手不足をめぐり議論（ABEMA TIMES） Yahoo!ニュース",
-    "summary_ja": "防衛費「50兆円」か「70〜80兆円」か 財源の壁と装備・人手不足をめぐり議論（ABEMA TIMES） Yahoo!ニュース",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWFJncnN1U1FsemVldll4OFNIajB0RWlHTHRiUlJSZWY4VFR2S3ZiRXN1cnZZWC0xZ1FwRWZmWi1oLUcwb3pHRy1OeWpVQnE0NW1yY3RXWjZocEJKZVNyTFI1NU1sbzMxaDE3UjFQazRHWDh0cXQzdG56UkFpQ2tuQzlvQXB2YWRl?oc=5",
+    "summary": "防衛費「50兆円」か「70〜80兆円」か 財源の壁と装備・人手不足をめぐり議論（ABEMA TIMES） ｄメニューニュース",
+    "summary_ja": "防衛費「50兆円」か「70〜80兆円」か 財源の壁と装備・人手不足をめぐり議論（ABEMA TIMES） ｄメニューニュース",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMGlOcUVOa1VjYWdHN3gtSEd0SW1DWEVIM2pmRTJtM1d5NlBuak40azRBU3pUZXBLRmJJd2RjcDhXMllJTk5OZ2w4Y19iTllqaXdPdy1oRm9JS1V4UHFMaWdpZlVlTTMtSXFTdUFwSVdrTGVfY2RlTEE1SlQza212aHNibXVpMzlHaEZNSHZicw?oc=5",
     "isSample": false
   },
   {
@@ -728,8 +700,8 @@
     "isSample": false
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZzlVbEQ2ZmxxVjk4aC1CLWdFcko1Rlg0UTR1R1R4OWVXZERNR0VMa1hMamEtMkc1YTVVY1pPdmdqNmZyaWhXcmRocnYxcmR5TDZmakllTUllTFpEODFwUTlVcU5DUVBWSy1MZzRzbnhjQkdybWpGRElUaWd3c1owbHQxU1JPcUZNRjJ6VkdJNXNaaF9lM0JfSS1XRkFPd0NyUl9tVklIRXZ6bEt1R3FqY202ckgxSk9vUFh0RDhMc1F4QQ?oc=5",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZzlVbEQ2ZmxxVjk4aC1CLWdFcko1Rlg0UTR1R1R4OWVXZERNR0VMa1hMamEtMkc1YTVVY1pPdmdqNmZyaWhXcmRocnYxcmR5TDZmakllTUllTFpEODFwUTlVcU5DUVBWSy1MZzRzbnhjQkdybWpGRElUaWd3c1owbHQxU1JPcUZNRjJ6VkdJNXNaaF9lM0JfSS1XRkFPd0NyUl9tVklIRXZ6bEt1R3FqY202ckgxSk9vUFh0RDhMc1F4QQ?oc=5",
+    "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYnNUR2wteElyemN0Q01UYXJieHIwTGZ1S05hYlQ2ZzNGQVdKVzBRemdOS3loMF92Q19jUERhUVE2cVBTbGFrQzN6UEl3NUpqRVJPLTF1Rm9oTkxNcnFFZ1BsTFFCeTZ3OUY1X0xfdHB5ZEtfMmlNWWp1aXozcUtvTkVUekhZVVd5Z3VKQ0VYZ04yM2ZrV09tdF9FemRwdjY2aWk3UzFoaEh1bVFubGxCb2JJOE8?oc=5",
+    "articleUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYnNUR2wteElyemN0Q01UYXJieHIwTGZ1S05hYlQ2ZzNGQVdKVzBRemdOS3loMF92Q19jUERhUVE2cVBTbGFrQzN6UEl3NUpqRVJPLTF1Rm9oTkxNcnFFZ1BsTFFCeTZ3OUY1X0xfdHB5ZEtfMmlNWWp1aXozcUtvTkVUekhZVVd5Z3VKQ0VYZ04yM2ZrV09tdF9FemRwdjY2aWk3UzFoaEh1bVFubGxCb2JJOE8?oc=5",
     "title": "DriX H-8 in operation in Greenland With BAS - exail.com",
     "title_ja": "DriX H-8 がグリーンランドで BAS を使用して稼働中 - exail.com",
     "source": "Exail Defense & Security",
@@ -738,7 +710,7 @@
     "category": "機雷",
     "summary": "DriX H-8 in operation in Greenland With BAS exail.com",
     "summary_ja": "DriX H-8 がグリーンランドで稼働中 BAS exail.com と提携",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZzlVbEQ2ZmxxVjk4aC1CLWdFcko1Rlg0UTR1R1R4OWVXZERNR0VMa1hMamEtMkc1YTVVY1pPdmdqNmZyaWhXcmRocnYxcmR5TDZmakllTUllTFpEODFwUTlVcU5DUVBWSy1MZzRzbnhjQkdybWpGRElUaWd3c1owbHQxU1JPcUZNRjJ6VkdJNXNaaF9lM0JfSS1XRkFPd0NyUl9tVklIRXZ6bEt1R3FqY202ckgxSk9vUFh0RDhMc1F4QQ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYnNUR2wteElyemN0Q01UYXJieHIwTGZ1S05hYlQ2ZzNGQVdKVzBRemdOS3loMF92Q19jUERhUVE2cVBTbGFrQzN6UEl3NUpqRVJPLTF1Rm9oTkxNcnFFZ1BsTFFCeTZ3OUY1X0xfdHB5ZEtfMmlNWWp1aXozcUtvTkVUekhZVVd5Z3VKQ0VYZ04yM2ZrV09tdF9FemRwdjY2aWk3UzFoaEh1bVFubGxCb2JJOE8?oc=5",
     "isSample": false
   },
   {
@@ -868,34 +840,6 @@
     "isSample": false
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS2NlaEhCSVpPQlNveHgwY2RMdjR0UGRYeGhfX2RHa0sxYVQ5YnpPZFJkMEJGS1d2ME5MMFZlSFpkN0hQajRWU24xU3VYZjZUb3k2ZERsX1R3dHZ6NWN5ZUNfVjU2dmR5Ym04WXE1UzVLY3pnUDlEU3NzcXcxSFg3aU1VOWtnTGNvZG95cDRSRQ?oc=5",
-    "articleUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS2NlaEhCSVpPQlNveHgwY2RMdjR0UGRYeGhfX2RHa0sxYVQ5YnpPZFJkMEJGS1d2ME5MMFZlSFpkN0hQajRWU24xU3VYZjZUb3k2ZERsX1R3dHZ6NWN5ZUNfVjU2dmR5Ym04WXE1UzVLY3pnUDlEU3NzcXcxSFg3aU1VOWtnTGNvZG95cDRSRQ?oc=5",
-    "title": "EpochGeo買収でBlackSkyに防衛データ統合のAIツール - Unite.AI",
-    "title_ja": "EpochGeo買収でBlackSkyに防衛データ統合のAIツール - Unite.AI",
-    "source": "宇宙・サイバー防衛",
-    "language": "ja",
-    "publishedAt": "2026-11-25T11:20:02+00:00",
-    "category": "技術",
-    "summary": "EpochGeo買収でBlackSkyに防衛データ統合のAIツール Unite.AI",
-    "summary_ja": "EpochGeo買収でBlackSkyに防衛データ統合のAIツール Unite.AI",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS2NlaEhCSVpPQlNveHgwY2RMdjR0UGRYeGhfX2RHa0sxYVQ5YnpPZFJkMEJGS1d2ME5MMFZlSFpkN0hQajRWU24xU3VYZjZUb3k2ZERsX1R3dHZ6NWN5ZUNfVjU2dmR5Ym04WXE1UzVLY3pnUDlEU3NzcXcxSFg3aU1VOWtnTGNvZG95cDRSRQ?oc=5",
-    "isSample": false
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ1RiVDhWZmV1X3JTQlcxR0txTFRMdWFxQnUyamNrUlEyY3VJVm96c1BjTG5iQ003VTJ5TTVaR0t2U3Rra0Zpb0pzaE5MYmtneU5uMW9vcTZJVHJvLWVCa3JZT2hMbWpKZEdpSHBNTW1QZGRmWngtTTZyX3ZwWS1GLTFaUjNodmxqTWc?oc=5",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ1RiVDhWZmV1X3JTQlcxR0txTFRMdWFxQnUyamNrUlEyY3VJVm96c1BjTG5iQ003VTJ5TTVaR0t2U3Rra0Zpb0pzaE5MYmtneU5uMW9vcTZJVHJvLWVCa3JZT2hMbWpKZEdpSHBNTW1QZGRmWngtTTZyX3ZwWS1GLTFaUjNodmxqTWc?oc=5",
-    "title": "NATO Allies Practice Submarine-Hunting In The Baltic - Navy Leaders",
-    "title_ja": "NATO同盟国はバルト海で潜水艦狩りを訓練 - 海軍指導者",
-    "source": "Navy Leaders",
-    "language": "en",
-    "publishedAt": "2026-11-25T11:01:06+00:00",
-    "category": "海上防衛",
-    "summary": "NATO Allies Practice Submarine-Hunting In The Baltic Navy Leaders",
-    "summary_ja": "NATO同盟国、バルト海海軍指導者らで潜水艦狩りを実践",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ1RiVDhWZmV1X3JTQlcxR0txTFRMdWFxQnUyamNrUlEyY3VJVm96c1BjTG5iQ003VTJ5TTVaR0t2U3Rra0Zpb0pzaE5MYmtneU5uMW9vcTZJVHJvLWVCa3JZT2hMbWpKZEdpSHBNTW1QZGRmWngtTTZyX3ZwWS1GLTFaUjNodmxqTWc?oc=5",
-    "isSample": false
-  },
-  {
     "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WeHNySjBtTGdSNkt2RG9MM1JQUF8wanhxaEprb3ZCMEwzd2hxNnBjNXNxMDBiUU11ek5BZGplSS1zMEg3WWVHa1otWVBhWVM4QnRXOWdwNTNvRGVkWVNCWDlKWHJRaGs?oc=5",
     "articleUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WeHNySjBtTGdSNkt2RG9MM1JQUF8wanhxaEprb3ZCMEwzd2hxNnBjNXNxMDBiUU11ek5BZGplSS1zMEg3WWVHa1otWVBhWVM4QnRXOWdwNTNvRGVkWVNCWDlKWHJRaGs?oc=5",
     "title": "IHI、防衛売上高は4年2.8倍へ 副社長「脱・自前主義で変化対応」 - 日経ビジネス電子版",
@@ -907,6 +851,20 @@
     "summary": "IHI、防衛売上高は4年2.8倍へ 副社長「脱・自前主義で変化対応」 日経ビジネス電子版",
     "summary_ja": "IHI、防衛売上高は4年2.8倍へ 副社長「脱・自前主義で変化対応」 日経ビジネス電子版",
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WeHNySjBtTGdSNkt2RG9MM1JQUF8wanhxaEprb3ZCMEwzd2hxNnBjNXNxMDBiUU11ek5BZGplSS1zMEg3WWVHa1otWVBhWVM4QnRXOWdwNTNvRGVkWVNCWDlKWHJRaGs?oc=5",
+    "isSample": false
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbnFxN0RDZC1tcklGcjhldjRuYXNscV9WMnVQR2pjUGRGY052U0lSeUp3VXd4ZC04SWo0d3NYUWptbFhsM1NlcWJZZjltSS1MbF9OTzBvM2lpS0kxV0dacUo5RFRfOHFLUVhQczNfV0NiQllRVjZKTkktU29ZYWZyTVg0TVBXc0h1Qk5WTmtGTk52aWEzbzNfVWltUFotRjZUOTFmaTY5NEZXUkY5X1AxWW5tZXhsNXEzQWtDVDRtTXlDWmtnUGdzYQ?oc=5",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbnFxN0RDZC1tcklGcjhldjRuYXNscV9WMnVQR2pjUGRGY052U0lSeUp3VXd4ZC04SWo0d3NYUWptbFhsM1NlcWJZZjltSS1MbF9OTzBvM2lpS0kxV0dacUo5RFRfOHFLUVhQczNfV0NiQllRVjZKTkktU29ZYWZyTVg0TVBXc0h1Qk5WTmtGTk52aWEzbzNfVWltUFotRjZUOTFmaTY5NEZXUkY5X1AxWW5tZXhsNXEzQWtDVDRtTXlDWmtnUGdzYQ?oc=5",
+    "title": "HII Awarded Largest International Unmanned Systems Contract in Company History by UK Ministry of Defence - HII",
+    "title_ja": "HII、英国国防省より企業史上最大の国際無人システム契約を獲得 - HII",
+    "source": "Mission Technologies / HII",
+    "language": "en",
+    "publishedAt": "2026-11-25T06:45:47+00:00",
+    "category": "技術",
+    "summary": "HII Awarded Largest International Unmanned Systems Contract in Company History by UK Ministry of Defence HII",
+    "summary_ja": "HII、英国国防省より企業史上最大の国際無人システム契約を獲得 HII",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbnFxN0RDZC1tcklGcjhldjRuYXNscV9WMnVQR2pjUGRGY052U0lSeUp3VXd4ZC04SWo0d3NYUWptbFhsM1NlcWJZZjltSS1MbF9OTzBvM2lpS0kxV0dacUo5RFRfOHFLUVhQczNfV0NiQllRVjZKTkktU29ZYWZyTVg0TVBXc0h1Qk5WTmtGTk52aWEzbzNfVWltUFotRjZUOTFmaTY5NEZXUkY5X1AxWW5tZXhsNXEzQWtDVDRtTXlDWmtnUGdzYQ?oc=5",
     "isSample": false
   },
   {
@@ -949,20 +907,6 @@
     "summary": "《シリーズ船舶金融》船舶融資残高、1兆円が視野に山口FG、国内建造船を優先、海外建造船にも限定対応 海事プレスONLINE",
     "summary_ja": "《シリーズ船舶金融》船舶融資残高、1兆円が視野に山口FG、国内建造船を優先、海外建造船にも限定対応 海事プレスONLINE",
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xcjJUZWhHWGlBelVpNmh5NnRsTGdSV3RMVGI5VmF1X3AzVE50SVVsaU10UE51Wlh5bndrR2llRGRYTlh2aGhXV3I4b0dmb1BMdk5HTG9QLTJ2SzhjeGlQVWs1MlBlMUU?oc=5",
-    "isSample": false
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVFZuVDZnT3pDRzQ4UmdaZHJJUUs5cGN3WUluWW1ZUllXV2o5QV9TdjVvUFA1LXdnU2hnVGhuckluV2xMcldiUFJrbzdYZVhweDd1VjcwWjdLTWVPMnR1elFBZnh5UE1YaWR4QzFaM1lBWUJjT2REaW5vakRpTkdjYjU1RGRiRTRYYjd5WEpfejE4ZHo4aE1IeS1zRdIBoAFBVV95cUxObjAtVXNPZWhWQ2hXdDNvRExYbVJLYlNEN21sSF83d3J2cEptdFZVYnVXSDRuWjJVT2pNVlNkVFR1WUNSRWF2UjdHM3J0YmVXRWxEeVd0MnptX080cTI2aG9TQjlScFZwT3FlOVhSYTEzSXpoNTRqNHd6OFNhVDJCdmRMNnQ4TlRLWEljMTZ5VDhORVFjandjYlNYTDY2WGp5?oc=5",
-    "articleUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVFZuVDZnT3pDRzQ4UmdaZHJJUUs5cGN3WUluWW1ZUllXV2o5QV9TdjVvUFA1LXdnU2hnVGhuckluV2xMcldiUFJrbzdYZVhweDd1VjcwWjdLTWVPMnR1elFBZnh5UE1YaWR4QzFaM1lBWUJjT2REaW5vakRpTkdjYjU1RGRiRTRYYjd5WEpfejE4ZHo4aE1IeS1zRdIBoAFBVV95cUxObjAtVXNPZWhWQ2hXdDNvRExYbVJLYlNEN21sSF83d3J2cEptdFZVYnVXSDRuWjJVT2pNVlNkVFR1WUNSRWF2UjdHM3J0YmVXRWxEeVd0MnptX080cTI2aG9TQjlScFZwT3FlOVhSYTEzSXpoNTRqNHd6OFNhVDJCdmRMNnQ4TlRLWEljMTZ5VDhORVFjandjYlNYTDY2WGp5?oc=5",
-    "title": "防衛分野のサイバーセキュリティ需要は、ジェネラル・ダイナミクスの株式投資家にとって何らかの対応を必要とするものなのか？ - Simply Wall St",
-    "title_ja": "防衛分野のサイバーセキュリティ需要は、ジェネラル・ダイナミクスの株式投資家にとって何らかの対応を必要とするものなのか？ - Simply Wall St",
-    "source": "宇宙・サイバー防衛",
-    "language": "ja",
-    "publishedAt": "2026-11-25T01:10:23+00:00",
-    "category": "サイバー",
-    "summary": "防衛分野のサイバーセキュリティ需要は、ジェネラル・ダイナミクスの株式投資家にとって何らかの対応を必要とするものなのか？ Simply Wall St",
-    "summary_ja": "防衛分野のサイバーセキュリティ需要は、ジェネラル・ダイナミクスの株式投資家にとって何らかの対応を必要とするものなのか？ Simply Wall St",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVFZuVDZnT3pDRzQ4UmdaZHJJUUs5cGN3WUluWW1ZUllXV2o5QV9TdjVvUFA1LXdnU2hnVGhuckluV2xMcldiUFJrbzdYZVhweDd1VjcwWjdLTWVPMnR1elFBZnh5UE1YaWR4QzFaM1lBWUJjT2REaW5vakRpTkdjYjU1RGRiRTRYYjd5WEpfejE4ZHo4aE1IeS1zRdIBoAFBVV95cUxObjAtVXNPZWhWQ2hXdDNvRExYbVJLYlNEN21sSF83d3J2cEptdFZVYnVXSDRuWjJVT2pNVlNkVFR1WUNSRWF2UjdHM3J0YmVXRWxEeVd0MnptX080cTI2aG9TQjlScFZwT3FlOVhSYTEzSXpoNTRqNHd6OFNhVDJCdmRMNnQ4TlRLWEljMTZ5VDhORVFjandjYlNYTDY2WGp5?oc=5",
     "isSample": false
   },
   {
@@ -1162,6 +1106,20 @@
     "isSample": false
   },
   {
+    "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yT2VSVHk1REozc2hMWDU5anpUbEtlNEVlVzZvMjZpUXhNcHBzakh0VVJaZkw0NDJoOUZSSkU3TnI4dDNpODNTLWlaZHdjakpfV2NZODNjNDIyMVcxQUZIUHRDR251UWxTVm8xTV9iR3FibVduNmlIX2hTaUdpOXc?oc=5",
+    "articleUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yT2VSVHk1REozc2hMWDU5anpUbEtlNEVlVzZvMjZpUXhNcHBzakh0VVJaZkw0NDJoOUZSSkU3TnI4dDNpODNTLWlaZHdjakpfV2NZODNjNDIyMVcxQUZIUHRDR251UWxTVm8xTV9iR3FibVduNmlIX2hTaUdpOXc?oc=5",
+    "title": "女性366人の個人情報を漏洩 三原市が自衛隊広島地方協力本部に誤って提供 自衛隊側が書き写して持ち帰る 2日後に自衛隊側から連絡受け判明（RCC中国放送） - Yahoo!ニュース",
+    "title_ja": "女性366人の個人情報を漏洩 三原市が自衛隊広島地方協力本部に誤って提供 自衛隊側が書き写して持ち帰る 2日後に自衛隊側から連絡受け判明（RCC中国放送） - Yahoo!ニュース",
+    "source": "防衛省・自衛隊",
+    "language": "ja",
+    "publishedAt": "2026-11-24T11:12:16+00:00",
+    "category": "国際情勢",
+    "summary": "女性366人の個人情報を漏洩 三原市が自衛隊広島地方協力本部に誤って提供 自衛隊側が書き写して持ち帰る 2日後に自衛隊側から連絡受け判明（RCC中国放送） Yahoo!ニュース",
+    "summary_ja": "女性366人の個人情報を漏洩 三原市が自衛隊広島地方協力本部に誤って提供 自衛隊側が書き写して持ち帰る 2日後に自衛隊側から連絡受け判明（RCC中国放送） Yahoo!ニュース",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yT2VSVHk1REozc2hMWDU5anpUbEtlNEVlVzZvMjZpUXhNcHBzakh0VVJaZkw0NDJoOUZSSkU3TnI4dDNpODNTLWlaZHdjakpfV2NZODNjNDIyMVcxQUZIUHRDR251UWxTVm8xTV9iR3FibVduNmlIX2hTaUdpOXc?oc=5",
+    "isSample": false
+  },
+  {
     "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lalpNeGFNbC1SZEFyb2JpWl90NzRLcVl0aXBzMXc0YU04bXc4ZG0zcXhNQ2gweWp1a29NckRLdmNXR05SMVNRZnRXeUNURy1UMDQ0YjdwUmlkNllaaWh4SmhlWTBfN0FJWlJmVA?oc=5",
     "articleUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lalpNeGFNbC1SZEFyb2JpWl90NzRLcVl0aXBzMXc0YU04bXc4ZG0zcXhNQ2gweWp1a29NckRLdmNXR05SMVNRZnRXeUNURy1UMDQ0YjdwUmlkNllaaWh4SmhlWTBfN0FJWlJmVA?oc=5",
     "title": "中国造船大手、拠点新設・再生へ揚子江が新工場計画再開、招商局は泉州造船再生 - 海事プレスONLINE",
@@ -1176,6 +1134,20 @@
     "isSample": false
   },
   {
+    "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTlEtU0ptcS1NdHo3VmRPVWdjYW9xbERncUR1TFZhNnZfUmF5SlQwOUxHLWs0T1R0WFVpT3FlSjNlTE5uYXZWQy1BVjUxSW9ldV84N1htVl9rWm5GMmhRcFJJelZ1Zk5tRUlxUGtmeVNGVFdyUkliSnlKdkRSbHlWSmd2WGc2SFMySXBkM3NrQ3hwX0sxUGFZT2pPWWhwX2NZZEdaMEJiRHhVMmhxVUo2Q2pUVWtsZ2haX3pITk10WnUwUTdWUGRmTg?oc=5",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTlEtU0ptcS1NdHo3VmRPVWdjYW9xbERncUR1TFZhNnZfUmF5SlQwOUxHLWs0T1R0WFVpT3FlSjNlTE5uYXZWQy1BVjUxSW9ldV84N1htVl9rWm5GMmhRcFJJelZ1Zk5tRUlxUGtmeVNGVFdyUkliSnlKdkRSbHlWSmd2WGc2SFMySXBkM3NrQ3hwX0sxUGFZT2pPWWhwX2NZZEdaMEJiRHhVMmhxVUo2Q2pUVWtsZ2haX3pITk10WnUwUTdWUGRmTg?oc=5",
+    "title": "KONGSBERG joins Brave Prime to strengthen collaboration with Ukrainian industry - Kongsberg",
+    "title_ja": "KONGSBERG が Brave Prime に加わり、ウクライナ産業との連携を強化 - Kongsberg",
+    "source": "KONGSBERG",
+    "language": "en",
+    "publishedAt": "2026-11-24T08:00:00+00:00",
+    "category": "UUV/AUV",
+    "summary": "KONGSBERG joins Brave Prime to strengthen collaboration with Ukrainian industry Kongsberg",
+    "summary_ja": "KONGSBERGがBrave Primeに加わり、ウクライナの業界Kongsbergとの連携を強化",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTlEtU0ptcS1NdHo3VmRPVWdjYW9xbERncUR1TFZhNnZfUmF5SlQwOUxHLWs0T1R0WFVpT3FlSjNlTE5uYXZWQy1BVjUxSW9ldV84N1htVl9rWm5GMmhRcFJJelZ1Zk5tRUlxUGtmeVNGVFdyUkliSnlKdkRSbHlWSmd2WGc2SFMySXBkM3NrQ3hwX0sxUGFZT2pPWWhwX2NZZEdaMEJiRHhVMmhxVUo2Q2pUVWtsZ2haX3pITk10WnUwUTdWUGRmTg?oc=5",
+    "isSample": false
+  },
+  {
     "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOENyOUlPWTNQSzdkQ1VmcFJkdnJuQV96c0E5NGE1eFpFNG1XWEQ4WGFMd2c5S0gtdGJBU21hU3k2enNHUDByOVF5c2ZJdWFnWlRxdXZwUS0zLVlsV2FUeXJ3UVZRNUw0VXAxREh3RkJaZGtFbjVOazhkWlZqNlRxZnVscHY?oc=5",
     "articleUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOENyOUlPWTNQSzdkQ1VmcFJkdnJuQV96c0E5NGE1eFpFNG1XWEQ4WGFMd2c5S0gtdGJBU21hU3k2enNHUDByOVF5c2ZJdWFnWlRxdXZwUS0zLVlsV2FUeXJ3UVZRNUw0VXAxREh3RkJaZGtFbjVOazhkWlZqNlRxZnVscHY?oc=5",
     "title": "H125 I High-Altitude Single-Engine Helicopter - Airbus",
@@ -1187,6 +1159,20 @@
     "summary": "H125 I High-Altitude Single-Engine Helicopter Airbus",
     "summary_ja": "H125 I 高高度単発ヘリコプター エアバス",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOENyOUlPWTNQSzdkQ1VmcFJkdnJuQV96c0E5NGE1eFpFNG1XWEQ4WGFMd2c5S0gtdGJBU21hU3k2enNHUDByOVF5c2ZJdWFnWlRxdXZwUS0zLVlsV2FUeXJ3UVZRNUw0VXAxREh3RkJaZGtFbjVOazhkWlZqNlRxZnVscHY?oc=5",
+    "isSample": false
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQlJHT0ZneDc5bUU4eVRHQmJVNXI5OUZ5SGctZjVkYjZIUVpzbWRhZFpJY3NkaHgxYVd2TThYbWphdjcyNWtqU3k3bkxvZFFPZlYtdWFlRUt2UktubEJvSDVVeTlOaHllbXVGN0g5VFVhcXVybWJDWmVHVWpXY3F4NXJrVEJ0WTNuS3lmS0J2TXY0Tm5laU1zdkxVSmVjZDBicGxUbDk2S2V6Qnp5c1Q2RnMxS085dW5EVkU5ZA?oc=5",
+    "articleUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQlJHT0ZneDc5bUU4eVRHQmJVNXI5OUZ5SGctZjVkYjZIUVpzbWRhZFpJY3NkaHgxYVd2TThYbWphdjcyNWtqU3k3bkxvZFFPZlYtdWFlRUt2UktubEJvSDVVeTlOaHllbXVGN0g5VFVhcXVybWJDWmVHVWpXY3F4NXJrVEJ0WTNuS3lmS0J2TXY0Tm5laU1zdkxVSmVjZDBicGxUbDk2S2V6Qnp5c1Q2RnMxS085dW5EVkU5ZA?oc=5",
+    "title": "Sky Aviation: rising to the ultimate cinematic challenge with the H125 - Airbus",
+    "title_ja": "Sky Aviation: H125 で究極の映画的挑戦に挑む - エアバス",
+    "source": "Airbus Defence and Space",
+    "language": "en",
+    "publishedAt": "2026-11-24T07:28:28+00:00",
+    "category": "航空防衛",
+    "summary": "Sky Aviation: rising to the ultimate cinematic challenge with the H125 Airbus",
+    "summary_ja": "Sky Aviation: H125 エアバスで究極の映画的挑戦に挑む",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQlJHT0ZneDc5bUU4eVRHQmJVNXI5OUZ5SGctZjVkYjZIUVpzbWRhZFpJY3NkaHgxYVd2TThYbWphdjcyNWtqU3k3bkxvZFFPZlYtdWFlRUt2UktubEJvSDVVeTlOaHllbXVGN0g5VFVhcXVybWJDWmVHVWpXY3F4NXJrVEJ0WTNuS3lmS0J2TXY0Tm5laU1zdkxVSmVjZDBicGxUbDk2S2V6Qnp5c1Q2RnMxS085dW5EVkU5ZA?oc=5",
     "isSample": false
   },
   {
@@ -1246,6 +1232,20 @@
     "isSample": false
   },
   {
+    "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb2d0V1hkVzYwNW9DTkUyZ2JYMDFac3psaWVkVmhVTWI5SWtfVGNqbVZBWElZcTF0MFRucDNoTlpHbXhzUlMyTFRFLWpqc0JLX1Iwa0w3aDFuMmhzVUlUanpiLURjWXE3RTFzcVFldGwyUEVZbk91aDFYcGhvemtDSVZZRFE5RlNGMVhWanB1UW1CbThMT1AzRVhqSDMzWUtuTzMwZWJjMzNkbzZQbnl5Ym13?oc=5",
+    "articleUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb2d0V1hkVzYwNW9DTkUyZ2JYMDFac3psaWVkVmhVTWI5SWtfVGNqbVZBWElZcTF0MFRucDNoTlpHbXhzUlMyTFRFLWpqc0JLX1Iwa0w3aDFuMmhzVUlUanpiLURjWXE3RTFzcVFldGwyUEVZbk91aDFYcGhvemtDSVZZRFE5RlNGMVhWanB1UW1CbThMT1AzRVhqSDMzWUtuTzMwZWJjMzNkbzZQbnl5Ym13?oc=5",
+    "title": "National Security and Competition Policy: Innovation, Procurement, and National Champions - CSIS | Center for Strategic and International Studies",
+    "title_ja": "国家安全保障と競争政策: イノベーション、調達、国内チャンピオン - CSIS |戦略国際​​問題研究センター",
+    "source": "CSIS Japan Chair",
+    "language": "en",
+    "publishedAt": "2026-11-23T19:41:52+00:00",
+    "category": "国際情勢",
+    "summary": "National Security and Competition Policy: Innovation, Procurement, and National Champions CSIS | Center for Strategic and International Studies",
+    "summary_ja": "国家安全保障と競争政策: イノベーション、調達、国内チャンピオン CSIS |戦略国際​​問題研究センター",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb2d0V1hkVzYwNW9DTkUyZ2JYMDFac3psaWVkVmhVTWI5SWtfVGNqbVZBWElZcTF0MFRucDNoTlpHbXhzUlMyTFRFLWpqc0JLX1Iwa0w3aDFuMmhzVUlUanpiLURjWXE3RTFzcVFldGwyUEVZbk91aDFYcGhvemtDSVZZRFE5RlNGMVhWanB1UW1CbThMT1AzRVhqSDMzWUtuTzMwZWJjMzNkbzZQbnl5Ym13?oc=5",
+    "isSample": false
+  },
+  {
     "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb3NCTV8ycmtVQXBJQ3pSTXBJSkJnMXE2TDZuLUM5cVJrNXpMUzlQMGs1NkRaQ1NKa0xhQ1lVcWtJbTR3Y3dHbjB0WDBLRER2ZEFjY3hvOEVTZ0tXbExtY1F6VW15ZTRDX0w1dUVvOXhoYlZvQXNlTkExQ2JEOEQ1YUVFM0c5YWJRaWdLcDJ4akE?oc=5",
     "articleUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb3NCTV8ycmtVQXBJQ3pSTXBJSkJnMXE2TDZuLUM5cVJrNXpMUzlQMGs1NkRaQ1NKa0xhQ1lVcWtJbTR3Y3dHbjB0WDBLRER2ZEFjY3hvOEVTZ0tXbExtY1F6VW15ZTRDX0w1dUVvOXhoYlZvQXNlTkExQ2JEOEQ1YUVFM0c5YWJRaWdLcDJ4akE?oc=5",
     "title": "Winning the Space Race Will Require a Diplomatic Victory at WRC-27 - CSIS | Center for Strategic and International Studies",
@@ -1255,7 +1255,7 @@
     "publishedAt": "2026-11-23T15:00:07+00:00",
     "category": "宇宙",
     "summary": "Winning the Space Race Will Require a Diplomatic Victory at WRC-27 CSIS | Center for Strategic and International Studies",
-    "summary_ja": "Winning the Space Race Will Require a Diplomatic Victory at WRC-27 CSIS |戦略国際​​問題研究センター",
+    "summary_ja": "宇宙開発競争に勝つには、WRC-27 CSIS での外交的勝利が必要 |戦略国際​​問題研究センター",
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb3NCTV8ycmtVQXBJQ3pSTXBJSkJnMXE2TDZuLUM5cVJrNXpMUzlQMGs1NkRaQ1NKa0xhQ1lVcWtJbTR3Y3dHbjB0WDBLRER2ZEFjY3hvOEVTZ0tXbExtY1F6VW15ZTRDX0w1dUVvOXhoYlZvQXNlTkExQ2JEOEQ1YUVFM0c5YWJRaWdLcDJ4akE?oc=5",
     "isSample": false
   },
@@ -1288,6 +1288,20 @@
     "isSample": false
   },
   {
+    "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZ1A3VHJYQ3MtY3hFbGIyUzA5MVF2clMyLUc5dDBtbERqWElvTUJLUlhtNXpjYmxNMWVYYVhvWWZGbW5DT2dRWXpMRWRNTmg2cmRvVmJ5Y2Q0NXIzaDV4MGZ6OUdXUUR0d29uMFZPNUYzTDRsTEkzWDZrNDY1dFNfaXVFVkNHdw?oc=5",
+    "articleUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZ1A3VHJYQ3MtY3hFbGIyUzA5MVF2clMyLUc5dDBtbERqWElvTUJLUlhtNXpjYmxNMWVYYVhvWWZGbW5DT2dRWXpMRWRNTmg2cmRvVmJ5Y2Q0NXIzaDV4MGZ6OUdXUUR0d29uMFZPNUYzTDRsTEkzWDZrNDY1dFNfaXVFVkNHdw?oc=5",
+    "title": "Euroguard Optionally Crewed Naval Vessel Launched - Navy Leaders",
+    "title_ja": "ユーロガード、オプションで乗員を乗せる海軍艦艇を進水 - 海軍指導者",
+    "source": "Navy Leaders",
+    "language": "en",
+    "publishedAt": "2026-11-23T11:02:10+00:00",
+    "category": "海上防衛",
+    "summary": "Euroguard Optionally Crewed Naval Vessel Launched Navy Leaders",
+    "summary_ja": "ユーロガードがオプションで乗組員を乗せた海軍艦艇を進水 海軍リーダー",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZ1A3VHJYQ3MtY3hFbGIyUzA5MVF2clMyLUc5dDBtbERqWElvTUJLUlhtNXpjYmxNMWVYYVhvWWZGbW5DT2dRWXpMRWRNTmg2cmRvVmJ5Y2Q0NXIzaDV4MGZ6OUdXUUR0d29uMFZPNUYzTDRsTEkzWDZrNDY1dFNfaXVFVkNHdw?oc=5",
+    "isSample": false
+  },
+  {
     "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0enFDZUhjUERxQzVDTkJHamFBVnRTR1c5NDV6Q3kxZ25hWnBvTU43UEJHcDBzblVZdW45a25aOUNsTmlrNWJaQkVxc3BGU0RlTVFjRTk0eHo0b0k4cnRNUTM5SkZ4Nm8?oc=5",
     "articleUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0enFDZUhjUERxQzVDTkJHamFBVnRTR1c5NDV6Q3kxZ25hWnBvTU43UEJHcDBzblVZdW45a25aOUNsTmlrNWJaQkVxc3BGU0RlTVFjRTk0eHo0b0k4cnRNUTM5SkZ4Nm8?oc=5",
     "title": "防衛産業の強化は「追い風」か、それとも… 軍需工場の記憶と教訓 [高市政権の安保見直し][安全保障関連3文書] - 朝日新聞",
@@ -1302,17 +1316,17 @@
     "isSample": false
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5fbGZWTTZ5eXlJSEliLUNyNEpOMWdRZzJwSjRwd1JKMUJla09nd0ZNdFd1Vk1HWWhGbE81RWFHOUNKWFNaX3lHc3NMcw?oc=5",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5fbGZWTTZ5eXlJSEliLUNyNEpOMWdRZzJwSjRwd1JKMUJla09nd0ZNdFd1Vk1HWWhGbE81RWFHOUNKWFNaX3lHc3NMcw?oc=5",
-    "title": "思わず息のむ衝撃映像2026 - TVer",
-    "title_ja": "思わず息のむ衝撃映像2026 - TVer",
-    "source": "防衛省・自衛隊",
+    "id": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRElwYUJWWEptVmlBMkx6cHBnRnNJUkNVNEpVclNtQVFzQlRLNE1EQi1tWjVHZF90US1wb0FoT3JfMkp1MGhnMGhnOHFRT3hiZ1Nsc3dhUURDSmdGMF94ekZpY0txWXZhLWhoUzJCSFI4S0xDbHhkcjdFdDJnRnN6YmF4cWNobUxqb2g0RnpGbW5jdHZlclB2dnNweFZOZ3RESEtVTmVjMlFoOVh5RVJaS2ItbjlPaC1fdndlZDkxbjFJTUVHVUROLUUtaw?oc=5",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRElwYUJWWEptVmlBMkx6cHBnRnNJUkNVNEpVclNtQVFzQlRLNE1EQi1tWjVHZF90US1wb0FoT3JfMkp1MGhnMGhnOHFRT3hiZ1Nsc3dhUURDSmdGMF94ekZpY0txWXZhLWhoUzJCSFI4S0xDbHhkcjdFdDJnRnN6YmF4cWNobUxqb2g0RnpGbW5jdHZlclB2dnNweFZOZ3RESEtVTmVjMlFoOVh5RVJaS2ItbjlPaC1fdndlZDkxbjFJTUVHVUROLUUtaw?oc=5",
+    "title": "ビットコインのプルーフ・オブ・ワークはAIサイバー攻撃を阻止できると元宇宙軍局長 - Bitcoin News",
+    "title_ja": "ビットコインのプルーフ・オブ・ワークはAIサイバー攻撃を阻止できると元宇宙軍局長 - Bitcoin News",
+    "source": "宇宙・サイバー防衛",
     "language": "ja",
-    "publishedAt": "2026-11-21T12:17:57+00:00",
-    "category": "国際情勢",
-    "summary": "思わず息のむ衝撃映像2026 TVer",
-    "summary_ja": "思わず息のむ衝撃映像2026 TVer",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5fbGZWTTZ5eXlJSEliLUNyNEpOMWdRZzJwSjRwd1JKMUJla09nd0ZNdFd1Vk1HWWhGbE81RWFHOUNKWFNaX3lHc3NMcw?oc=5",
+    "publishedAt": "2026-11-22T02:38:16+00:00",
+    "category": "宇宙",
+    "summary": "ビットコインのプルーフ・オブ・ワークはAIサイバー攻撃を阻止できると元宇宙軍局長 Bitcoin News",
+    "summary_ja": "ビットコインのプルーフ・オブ・ワークはAIサイバー攻撃を阻止できると元宇宙軍局長 Bitcoin News",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRElwYUJWWEptVmlBMkx6cHBnRnNJUkNVNEpVclNtQVFzQlRLNE1EQi1tWjVHZF90US1wb0FoT3JfMkp1MGhnMGhnOHFRT3hiZ1Nsc3dhUURDSmdGMF94ekZpY0txWXZhLWhoUzJCSFI4S0xDbHhkcjdFdDJnRnN6YmF4cWNobUxqb2g0RnpGbW5jdHZlclB2dnNweFZOZ3RESEtVTmVjMlFoOVh5RVJaS2ItbjlPaC1fdndlZDkxbjFJTUVHVUROLUUtaw?oc=5",
     "isSample": false
   },
   {
@@ -1355,20 +1369,6 @@
     "summary": "The Cook Islands and the Future of Seabed Mining in the Pacific CSIS | Center for Strategic and International Studies",
     "summary_ja": "クック諸島と太平洋における海底採掘の将来 CSIS |戦略国際​​問題研究センター",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdVNYZUdieXVSQjJZOVluTEZBUG1yQ1pja3BTYjR4RVIzT3l3Q1ZFTWgtZjgybzVjVWpBZkRqSjBiSFMyeU9WSzB3elNSVTVHWVM0Zi1fNWdPb1drN3NOOXFwRXVXdUZZS2hvMXIzOV9icWVfOGJwd1lwSVF2WV8yXw?oc=5",
-    "isSample": false
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdzVEeHFJQ0VKTHNQcDVhWElPR3pvVkg2MWYtYlZmUHRWNDNyZzdkSUd3MEF1bXZQQmdNUk43VzZkLUZDazJWZWE3M09JaXdRRUdySFV1VC1UNGxOanU1UThYRnR0NE9EQW9PTERtd3M3RjRKd0pkWUUyN1VxM25QR3FzQTZIN28?oc=5",
-    "articleUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdzVEeHFJQ0VKTHNQcDVhWElPR3pvVkg2MWYtYlZmUHRWNDNyZzdkSUd3MEF1bXZQQmdNUk43VzZkLUZDazJWZWE3M09JaXdRRUdySFV1VC1UNGxOanU1UThYRnR0NE9EQW9PTERtd3M3RjRKd0pkWUUyN1VxM25QR3FzQTZIN28?oc=5",
-    "title": "Experts React: Takeaways from President Trump’s Trip to Asia - CSIS | Center for Strategic and International Studies",
-    "title_ja": "専門家の反応：トランプ大統領のアジア訪問から得た教訓 - CSIS |戦略国際​​問題研究センター",
-    "source": "CSIS Japan Chair",
-    "language": "en",
-    "publishedAt": "2026-11-20T18:14:09+00:00",
-    "category": "国際情勢",
-    "summary": "Experts React: Takeaways from President Trump’s Trip to Asia CSIS | Center for Strategic and International Studies",
-    "summary_ja": "専門家の反応：トランプ大統領のアジア訪問から得た知見 CSIS |戦略国際​​問題研究センター",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdzVEeHFJQ0VKTHNQcDVhWElPR3pvVkg2MWYtYlZmUHRWNDNyZzdkSUd3MEF1bXZQQmdNUk43VzZkLUZDazJWZWE3M09JaXdRRUdySFV1VC1UNGxOanU1UThYRnR0NE9EQW9PTERtd3M3RjRKd0pkWUUyN1VxM25QR3FzQTZIN28?oc=5",
     "isSample": false
   },
   {
@@ -1434,11 +1434,39 @@
     "title_ja": "英国初の完全自動化軍需施設が開設 - BAE Systems",
     "source": "BAE Systems",
     "language": "en",
-    "publishedAt": "2026-11-20T07:59:00+00:00",
+    "publishedAt": "2026-11-20T08:00:00+00:00",
     "category": "海上防衛",
     "summary": "UK’s first fully automated munitions facility opens BAE Systems",
     "summary_ja": "英国初の完全自動化軍需施設がBAEシステムズを開設",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRmtyVlFnRjlDTU9UcDJkME9td28zQWQ3MURXa0FKNlctSEJFSVRlbWc0c1pmYTdtaHVlb3RXNVZLUXJmVDJvZlBKX0xVSFBHZVctaHFvR1B5RkY3cG40NDdGdElCYy1ZOVV2cUNoay1iVmtkbm9YQ2ZJdnVzUUViUTlqSFpGMkh3OTB1ZzFua2FDdw?oc=5",
+    "isSample": false
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVzRhNThvNGVnMVhzNXFTNkJPNndKekFOYjdVNFpFQlMweVZZUHB6emk3ZnZZRWFxak5GT2VqVEFtVTJreTA0bkl1c1ozQ1hMX29FbGV6bGg2U0VCa3Z5OFFiRkdMUzh4ZnRER2hkbmFCVWZXVEZQaFVfaFI3eWdTaFdB?oc=5",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVzRhNThvNGVnMVhzNXFTNkJPNndKekFOYjdVNFpFQlMweVZZUHB6emk3ZnZZRWFxak5GT2VqVEFtVTJreTA0bkl1c1ozQ1hMX29FbGV6bGg2U0VCa3Z5OFFiRkdMUzh4ZnRER2hkbmFCVWZXVEZQaFVfaFI3eWdTaFdB?oc=5",
+    "title": "Member of Technical Staff (Security Research Group) - Sakana AI",
+    "title_ja": "技術スタッフ（セキュリティ研究グループ） - さかなAI",
+    "source": "Sakana AI",
+    "language": "en",
+    "publishedAt": "2026-11-20T03:23:59+00:00",
+    "category": "技術",
+    "summary": "Member of Technical Staff (Security Research Group) Sakana AI",
+    "summary_ja": "技術スタッフ（セキュリティ研究グループ） さかなAI",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVzRhNThvNGVnMVhzNXFTNkJPNndKekFOYjdVNFpFQlMweVZZUHB6emk3ZnZZRWFxak5GT2VqVEFtVTJreTA0bkl1c1ozQ1hMX29FbGV6bGg2U0VCa3Z5OFFiRkdMUzh4ZnRER2hkbmFCVWZXVEZQaFVfaFI3eWdTaFdB?oc=5",
+    "isSample": false
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkLWtUcUtfTmhBSHZHUnRDZmJhZ0NKa0dwUGtyUGZjVURONWdMYkxTckt3NlNiUk9zN2ZPa0hWYjYweTZpTFEzaXhjaw?oc=5",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkLWtUcUtfTmhBSHZHUnRDZmJhZ0NKa0dwUGtyUGZjVURONWdMYkxTckt3NlNiUk9zN2ZPa0hWYjYweTZpTFEzaXhjaw?oc=5",
+    "title": "Nucleus: High-Fidelity Image Generation - shield.ai",
+    "title_ja": "Nucleus: 高忠実度の画像生成 - Shield.ai",
+    "source": "Shield AI",
+    "language": "en",
+    "publishedAt": "2026-11-19T21:28:04+00:00",
+    "category": "技術",
+    "summary": "Nucleus: High-Fidelity Image Generation shield.ai",
+    "summary_ja": "Nucleus: 高忠実度画像生成 Shield.ai",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkLWtUcUtfTmhBSHZHUnRDZmJhZ0NKa0dwUGtyUGZjVURONWdMYkxTckt3NlNiUk9zN2ZPa0hWYjYweTZpTFEzaXhjaw?oc=5",
     "isSample": false
   },
   {
@@ -1470,17 +1498,31 @@
     "isSample": false
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTlEtU0ptcS1NdHo3VmRPVWdjYW9xbERncUR1TFZhNnZfUmF5SlQwOUxHLWs0T1R0WFVpT3FlSjNlTE5uYXZWQy1BVjUxSW9ldV84N1htVl9rWm5GMmhRcFJJelZ1Zk5tRUlxUGtmeVNGVFdyUkliSnlKdkRSbHlWSmd2WGc2SFMySXBkM3NrQ3hwX0sxUGFZT2pPWWhwX2NZZEdaMEJiRHhVMmhxVUo2Q2pUVWtsZ2haX3pITk10WnUwUTdWUGRmTg?oc=5",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTlEtU0ptcS1NdHo3VmRPVWdjYW9xbERncUR1TFZhNnZfUmF5SlQwOUxHLWs0T1R0WFVpT3FlSjNlTE5uYXZWQy1BVjUxSW9ldV84N1htVl9rWm5GMmhRcFJJelZ1Zk5tRUlxUGtmeVNGVFdyUkliSnlKdkRSbHlWSmd2WGc2SFMySXBkM3NrQ3hwX0sxUGFZT2pPWWhwX2NZZEdaMEJiRHhVMmhxVUo2Q2pUVWtsZ2haX3pITk10WnUwUTdWUGRmTg?oc=5",
-    "title": "KONGSBERG joins Brave Prime to strengthen collaboration with Ukrainian industry - Kongsberg",
-    "title_ja": "KONGSBERG が Brave Prime に加わり、ウクライナ産業との連携を強化 - Kongsberg",
-    "source": "KONGSBERG",
+    "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPM0dRT0lsd2RGdWhsWUxxM3REZnY0YXZfUHI5eHNrRGpTVnNUMW5ZOUt6Wms0OWxiUFVELUdDVXZjaXZiMGNCczdTVkRaMVJ3T1MtcGs4cmhpdFpIS2VRNEw0QnZtNUx1dlYwQ05NVzl0Wm93NWNVTDBPLVo0aUFPUlBkTmE5QQ?oc=5",
+    "articleUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPM0dRT0lsd2RGdWhsWUxxM3REZnY0YXZfUHI5eHNrRGpTVnNUMW5ZOUt6Wms0OWxiUFVELUdDVXZjaXZiMGNCczdTVkRaMVJ3T1MtcGs4cmhpdFpIS2VRNEw0QnZtNUx1dlYwQ05NVzl0Wm93NWNVTDBPLVo0aUFPUlBkTmE5QQ?oc=5",
+    "title": "HII Hosts U.S. Marine Corps Officers at Ingalls Shipbuilding - HII",
+    "title_ja": "HII、インガルス造船所で米海兵隊士官を受け入れ - HII",
+    "source": "Mission Technologies / HII",
     "language": "en",
-    "publishedAt": "2026-11-19T11:07:30+00:00",
-    "category": "UUV/AUV",
-    "summary": "KONGSBERG joins Brave Prime to strengthen collaboration with Ukrainian industry Kongsberg",
-    "summary_ja": "KONGSBERGがBrave Primeに加わり、ウクライナの業界Kongsbergとの連携を強化",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTlEtU0ptcS1NdHo3VmRPVWdjYW9xbERncUR1TFZhNnZfUmF5SlQwOUxHLWs0T1R0WFVpT3FlSjNlTE5uYXZWQy1BVjUxSW9ldV84N1htVl9rWm5GMmhRcFJJelZ1Zk5tRUlxUGtmeVNGVFdyUkliSnlKdkRSbHlWSmd2WGc2SFMySXBkM3NrQ3hwX0sxUGFZT2pPWWhwX2NZZEdaMEJiRHhVMmhxVUo2Q2pUVWtsZ2haX3pITk10WnUwUTdWUGRmTg?oc=5",
+    "publishedAt": "2026-11-19T08:00:00+00:00",
+    "category": "技術",
+    "summary": "HII Hosts U.S. Marine Corps Officers at Ingalls Shipbuilding HII",
+    "summary_ja": "HII、インガルス造船所で米海兵隊士官を受け入れ HII",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPM0dRT0lsd2RGdWhsWUxxM3REZnY0YXZfUHI5eHNrRGpTVnNUMW5ZOUt6Wms0OWxiUFVELUdDVXZjaXZiMGNCczdTVkRaMVJ3T1MtcGs4cmhpdFpIS2VRNEw0QnZtNUx1dlYwQ05NVzl0Wm93NWNVTDBPLVo0aUFPUlBkTmE5QQ?oc=5",
+    "isSample": false
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNWtDQW9NM2wxT0pwWlRMbGtYNnp0OFUwcXBYYzcxSmktRlpDOXV3UmxYVkI1UlZpNWYyZWNteHk2dG1OaEEwU1hwN05fQXU4bHFWbVpGR1NwMHdYc1FJb0JySXlnWm92blVjamFsWXV6T2h6b0FjZWptY3BzYk9HeU5zdXFRZExjTFpETFdRZ2RPZXBMTy1weElLanBUNTZVbDZLR0w5ekVrZWxCRWpLTU0xNWdwV2RLXzRHUg?oc=5",
+    "articleUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNWtDQW9NM2wxT0pwWlRMbGtYNnp0OFUwcXBYYzcxSmktRlpDOXV3UmxYVkI1UlZpNWYyZWNteHk2dG1OaEEwU1hwN05fQXU4bHFWbVpGR1NwMHdYc1FJb0JySXlnWm92blVjamFsWXV6T2h6b0FjZWptY3BzYk9HeU5zdXFRZExjTFpETFdRZ2RPZXBMTy1weElLanBUNTZVbDZLR0w5ekVrZWxCRWpLTU0xNWdwV2RLXzRHUg?oc=5",
+    "title": "Airbus space technology facilitates scientific research in Antarctica - Airbus",
+    "title_ja": "エアバスの宇宙技術が南極での科学研究を促進 - エアバス",
+    "source": "Airbus Defence and Space",
+    "language": "en",
+    "publishedAt": "2026-11-19T08:00:00+00:00",
+    "category": "宇宙",
+    "summary": "Airbus space technology facilitates scientific research in Antarctica Airbus",
+    "summary_ja": "エアバスの宇宙技術が南極での科学研究を促進 エアバス",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNWtDQW9NM2wxT0pwWlRMbGtYNnp0OFUwcXBYYzcxSmktRlpDOXV3UmxYVkI1UlZpNWYyZWNteHk2dG1OaEEwU1hwN05fQXU4bHFWbVpGR1NwMHdYc1FJb0JySXlnWm92blVjamFsWXV6T2h6b0FjZWptY3BzYk9HeU5zdXFRZExjTFpETFdRZ2RPZXBMTy1weElLanBUNTZVbDZLR0w5ekVrZWxCRWpLTU0xNWdwV2RLXzRHUg?oc=5",
     "isSample": false
   },
   {
@@ -1554,17 +1596,17 @@
     "isSample": false
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QT3VPUHVUVkEzWFNNNk9SWEFKOWR5aURmOVNnazFXUWNHZVJmZGN0aDM3dk9WS25zVjFLUG04b3BEU0Y1dUtBSVRmY05nRk5tSzhqZTFCdktLalpvOGlmdUF0dl9VWjBYQWJ3?oc=5",
-    "articleUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QT3VPUHVUVkEzWFNNNk9SWEFKOWR5aURmOVNnazFXUWNHZVJmZGN0aDM3dk9WS25zVjFLUG04b3BEU0Y1dUtBSVRmY05nRk5tSzhqZTFCdktLalpvOGlmdUF0dl9VWjBYQWJ3?oc=5",
-    "title": "Investors | Individual shareholders - Airbus",
-    "title_ja": "投資家 |個人株主 - エアバス",
+    "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPS01sYWZOYXk3aTIwTnl1TWtEWUxjYTRYOGtoVENTX0NfaVUyUThSdEtyYUJyWmxLZHp5YWVhWW1WaEZJMzJPaE1xd09GX0UtWUdXSXd3ZFdzR0RCaHBZM0VHekVYV3NjWnVjX085QlpHRE9JSVJ4ZFN5UFM5WDZtNU05endRYlBfSks1TGNpcEN2OG55djZmUzZlZ2pqSTVRMzBBUUcwSklKclRkTldvM21qa0Izdw?oc=5",
+    "articleUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPS01sYWZOYXk3aTIwTnl1TWtEWUxjYTRYOGtoVENTX0NfaVUyUThSdEtyYUJyWmxLZHp5YWVhWW1WaEZJMzJPaE1xd09GX0UtWUdXSXd3ZFdzR0RCaHBZM0VHekVYV3NjWnVjX085QlpHRE9JSVJ4ZFN5UFM5WDZtNU05endRYlBfSks1TGNpcEN2OG55djZmUzZlZ2pqSTVRMzBBUUcwSklKclRkTldvM21qa0Izdw?oc=5",
+    "title": "The Dutch touch: Sharpening the H225M’s combat edge for the RNLASF - Airbus",
+    "title_ja": "オランダのタッチ: RNLASF 向けの H225M の戦闘力を研ぎ澄ます - エアバス",
     "source": "Airbus Defence and Space",
     "language": "en",
-    "publishedAt": "2026-11-18T07:27:31+00:00",
+    "publishedAt": "2026-11-18T08:00:00+00:00",
     "category": "航空防衛",
-    "summary": "Investors | Individual shareholders Airbus",
-    "summary_ja": "投資家 |個人株主 エアバス",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QT3VPUHVUVkEzWFNNNk9SWEFKOWR5aURmOVNnazFXUWNHZVJmZGN0aDM3dk9WS25zVjFLUG04b3BEU0Y1dUtBSVRmY05nRk5tSzhqZTFCdktLalpvOGlmdUF0dl9VWjBYQWJ3?oc=5",
+    "summary": "The Dutch touch: Sharpening the H225M’s combat edge for the RNLASF Airbus",
+    "summary_ja": "オランダのタッチ: RNLASF エアバス向けの H225M の戦闘力を研ぎ澄ます",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPS01sYWZOYXk3aTIwTnl1TWtEWUxjYTRYOGtoVENTX0NfaVUyUThSdEtyYUJyWmxLZHp5YWVhWW1WaEZJMzJPaE1xd09GX0UtWUdXSXd3ZFdzR0RCaHBZM0VHekVYV3NjWnVjX085QlpHRE9JSVJ4ZFN5UFM5WDZtNU05endRYlBfSks1TGNpcEN2OG55djZmUzZlZ2pqSTVRMzBBUUcwSklKclRkTldvM21qa0Izdw?oc=5",
     "isSample": false
   },
   {
@@ -1607,6 +1649,20 @@
     "summary": "Technical News ClassNK",
     "summary_ja": "テクニカルニュース ClassNK",
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pNDFRcGk2cXNRZ2MzbDVYb3NGdmR1RUNSVzlRcXJUdlhwaVVFcHZNZ0phY2F6SzcxTExlYllzM3NjbV9QdW9XTXhIQVpGTkNKVmRMVUVhNlV0c0JHZ3cwbkJzTzUtWlprR2w4?oc=5",
+    "isSample": false
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORFdvN18xb0djS0J0dU83VkRqcm10SkRYaDc1Z0FCYkY3TEl4VFZua0cxd3lLaGg0Y19pVnVGdXVzUjdLanNDUW5nTEJGbUFxMEVta0pHcHFHTjJSbmdEOW5FalRZTW01azVYZHRsb0pqejhyXzA3Nk9KQU9kT0hTY01qUXU4ZzB2VmZ6MjhMR3FiZzQ?oc=5",
+    "articleUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORFdvN18xb0djS0J0dU83VkRqcm10SkRYaDc1Z0FCYkY3TEl4VFZua0cxd3lLaGg0Y19pVnVGdXVzUjdLanNDUW5nTEJGbUFxMEVta0pHcHFHTjJSbmdEOW5FalRZTW01azVYZHRsb0pqejhyXzA3Nk9KQU9kT0hTY01qUXU4ZzB2VmZ6MjhMR3FiZzQ?oc=5",
+    "title": "- HII",
+    "title_ja": "-HII",
+    "source": "Mission Technologies / HII",
+    "language": "en",
+    "publishedAt": "2026-11-17T09:34:13+00:00",
+    "category": "技術",
+    "summary": "HII",
+    "summary_ja": "HⅡ",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORFdvN18xb0djS0J0dU83VkRqcm10SkRYaDc1Z0FCYkY3TEl4VFZua0cxd3lLaGg0Y19pVnVGdXVzUjdLanNDUW5nTEJGbUFxMEVta0pHcHFHTjJSbmdEOW5FalRZTW01azVYZHRsb0pqejhyXzA3Nk9KQU9kT0hTY01qUXU4ZzB2VmZ6MjhMR3FiZzQ?oc=5",
     "isSample": false
   },
   {
@@ -1719,6 +1775,20 @@
     "summary": "ClassNK Web Portal ClassNK",
     "summary_ja": "ClassNKウェブポータル ClassNK",
     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9iTGUyWjNZZE8wbkcxYXhyRVAwYkFKUFN5NGdjTXJlYkNmTU5wenlLenYzQUFkWmZZV3p6SVd1aUhwZG1FLS1IWGhmVG1Nbms3b2V3?oc=5",
+    "isSample": false
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpRzJuTzJLWDBBVGQxNkVla0h3ZmtXLXhVWG9QQk9FY0tSdEF2dURsU2Y4ZUltbGcxc243S1JhcnUzRFVLaGFyc0dnbWxybEotVnpTX3d6aTN2dnNQbWpnYVE2SU5Nb1dSWGZ3ZHliaFc4cG5XZ2RaMw?oc=5",
+    "articleUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpRzJuTzJLWDBBVGQxNkVla0h3ZmtXLXhVWG9QQk9FY0tSdEF2dURsU2Y4ZUltbGcxc243S1JhcnUzRFVLaGFyc0dnbWxybEotVnpTX3d6aTN2dnNQbWpnYVE2SU5Nb1dSWGZ3ZHliaFc4cG5XZ2RaMw?oc=5",
+    "title": "Lieutenant Commander Alberto Lonardo - Navy Leaders",
+    "title_ja": "アルベルト・ロナルド中佐 - 海軍指導者",
+    "source": "Navy Leaders",
+    "language": "en",
+    "publishedAt": "2026-11-13T00:29:37+00:00",
+    "category": "海上防衛",
+    "summary": "Lieutenant Commander Alberto Lonardo Navy Leaders",
+    "summary_ja": "アルベルト・ロナルド中佐 海軍指導者",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpRzJuTzJLWDBBVGQxNkVla0h3ZmtXLXhVWG9QQk9FY0tSdEF2dURsU2Y4ZUltbGcxc243S1JhcnUzRFVLaGFyc0dnbWxybEotVnpTX3d6aTN2dnNQbWpnYVE2SU5Nb1dSWGZ3ZHliaFc4cG5XZ2RaMw?oc=5",
     "isSample": false
   },
   {
@@ -1862,34 +1932,6 @@
     "isSample": false
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9YQW54TnlBUW5Vd3cxMDNXVF92LVpDNnpVVjZkTkNGMVU2WWpIQThyRU5SU0xUclBkdUpWMnc3M2hUcFFHWjNsU3Q1YnNzTHFGUWpLc0hHajluelE2bk02LW5DWEV6TlVJTnR3N0h1NDhvNlZMMnRDOXZR?oc=5",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9YQW54TnlBUW5Vd3cxMDNXVF92LVpDNnpVVjZkTkNGMVU2WWpIQThyRU5SU0xUclBkdUpWMnc3M2hUcFFHWjNsU3Q1YnNzTHFGUWpLc0hHajluelE2bk02LW5DWEV6TlVJTnR3N0h1NDhvNlZMMnRDOXZR?oc=5",
-    "title": "ForceShield - Thales",
-    "title_ja": "フォースシールド - タレス",
-    "source": "Thales Defence",
-    "language": "en",
-    "publishedAt": "2026-10-18T23:54:56+00:00",
-    "category": "機雷",
-    "summary": "ForceShield Thales",
-    "summary_ja": "フォースシールド・タレス",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9YQW54TnlBUW5Vd3cxMDNXVF92LVpDNnpVVjZkTkNGMVU2WWpIQThyRU5SU0xUclBkdUpWMnc3M2hUcFFHWjNsU3Q1YnNzTHFGUWpLc0hHajluelE2bk02LW5DWEV6TlVJTnR3N0h1NDhvNlZMMnRDOXZR?oc=5",
-    "isSample": false
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcVRDQUlBX0hmX0lzamNzUjh3UGtHVURfWFVWNE94T2RwcXBUTFlrcDBrRTNqU0ZqY2pwVmNIdk50TGVqc280d2ZSdm1NbzJOT2F4WjdJR0JXbUkxZUNrNXU2dF9XWWdMMkVPOGJDZmJBNlNTWUtka1U5dTV2NDI1VFh4eHpDcXVldkhzR3BBbHhXTk0wOHlHdGtJYXJiWDNPUjhZdUY1YmZ1MXBJcXVIakxJMVpReEhHQ2c?oc=5",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcVRDQUlBX0hmX0lzamNzUjh3UGtHVURfWFVWNE94T2RwcXBUTFlrcDBrRTNqU0ZqY2pwVmNIdk50TGVqc280d2ZSdm1NbzJOT2F4WjdJR0JXbUkxZUNrNXU2dF9XWWdMMkVPOGJDZmJBNlNTWUtka1U5dTV2NDI1VFh4eHpDcXVldkhzR3BBbHhXTk0wOHlHdGtJYXJiWDNPUjhZdUY1YmZ1MXBJcXVIakxJMVpReEhHQ2c?oc=5",
-    "title": "Airbus Corporate Presentation November 2026 EN - Airbus",
-    "title_ja": "エアバス企業プレゼンテーション 2026 年 11 月 JP - Airbus",
-    "source": "Airbus Defence and Space",
-    "language": "en",
-    "publishedAt": "2026-10-03T02:02:32+00:00",
-    "category": "航空防衛",
-    "summary": "Airbus Corporate Presentation November 2026 EN Airbus",
-    "summary_ja": "エアバス企業プレゼンテーション 2026 年 11 月 JP Airbus",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcVRDQUlBX0hmX0lzamNzUjh3UGtHVURfWFVWNE94T2RwcXBUTFlrcDBrRTNqU0ZqY2pwVmNIdk50TGVqc280d2ZSdm1NbzJOT2F4WjdJR0JXbUkxZUNrNXU2dF9XWWdMMkVPOGJDZmJBNlNTWUtka1U5dTV2NDI1VFh4eHpDcXVldkhzR3BBbHhXTk0wOHlHdGtJYXJiWDNPUjhZdUY1YmZ1MXBJcXVIakxJMVpReEhHQ2c?oc=5",
-    "isSample": false
-  },
-  {
     "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ubFA2V0g5STdZOVJ3cnI5NmUzZVloNFE1RTFnLTVmdE9Ld0QtbXk2TllibnQ0NHNZV0NQc011Z0o2VXZWNGUtRmNERk9wLVg1UXJoMTlhMTRYRkluVW1KbGxsb0xnYUU?oc=5",
     "articleUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ubFA2V0g5STdZOVJ3cnI5NmUzZVloNFE1RTFnLTVmdE9Ld0QtbXk2TllibnQ0NHNZV0NQc011Z0o2VXZWNGUtRmNERk9wLVg1UXJoMTlhMTRYRkluVW1KbGxsb0xnYUU?oc=5",
     "title": "NYK plants flag in Silicon Valley - Splash247",
@@ -1918,6 +1960,20 @@
     "isSample": false
   },
   {
+    "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE93UDZ1Y2F1VjZmRmlERWJyTS05STJlSVVVUmRDOHNTTGhiMmNDOWRMSGYzMkZGOUo4SDlSbEZDZThYZHJ2TTJxMjFsbEg0OEFr?oc=5",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE93UDZ1Y2F1VjZmRmlERWJyTS05STJlSVVVUmRDOHNTTGhiMmNDOWRMSGYzMkZGOUo4SDlSbEZDZThYZHJ2TTJxMjFsbEg0OEFr?oc=5",
+    "title": "REMUS 130 UUVs - HII",
+    "title_ja": "REMUS 130 UUV - HII",
+    "source": "Mission Technologies / HII",
+    "language": "en",
+    "publishedAt": "2026-04-25T12:27:15+00:00",
+    "category": "UUV/AUV",
+    "summary": "REMUS 130 UUVs HII",
+    "summary_ja": "REMUS 130 UUV HII",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE93UDZ1Y2F1VjZmRmlERWJyTS05STJlSVVVUmRDOHNTTGhiMmNDOWRMSGYzMkZGOUo4SDlSbEZDZThYZHJ2TTJxMjFsbEg0OEFr?oc=5",
+    "isSample": false
+  },
+  {
     "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jcFZlQnVPZ1d4WlNSRWtna3FuNVJDc1pZUWZZbnVINmhhNDMwblQ0M2t2czZqT1JiZnhaV3M5bE9xOTkzVU4yb3dEVG1HQjNBMzhNcg?oc=5",
     "articleUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jcFZlQnVPZ1d4WlNSRWtna3FuNVJDc1pZUWZZbnVINmhhNDMwblQ0M2t2czZqT1JiZnhaV3M5bE9xOTkzVU4yb3dEVG1HQjNBMzhNcg?oc=5",
     "title": "Press room - Kongsberg",
@@ -1932,6 +1988,34 @@
     "isSample": false
   },
   {
+    "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1mTVk0TTFTaXBCejBTX3N6am9TNEhLSVRTU0N4cGdNZ3N6UVZ0NHNkSVJDYUQzOFVWaWpZclprYVNlX3h4OGlVcG5WWjRuXzJVMEVlbUZHcXdMWHk0dXJlSl81NUU?oc=5",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1mTVk0TTFTaXBCejBTX3N6am9TNEhLSVRTU0N4cGdNZ3N6UVZ0NHNkSVJDYUQzOFVWaWpZclprYVNlX3h4OGlVcG5WWjRuXzJVMEVlbUZHcXdMWHk0dXJlSl81NUU?oc=5",
+    "title": "Press Release Archives - Ocean Infinity",
+    "title_ja": "プレスリリースアーカイブ - Ocean Infinity",
+    "source": "Ocean Infinity",
+    "language": "en",
+    "publishedAt": "2025-11-14T17:00:03+00:00",
+    "category": "USV/ASV",
+    "summary": "Press Release Archives Ocean Infinity",
+    "summary_ja": "プレスリリースアーカイブ Ocean Infinity",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1mTVk0TTFTaXBCejBTX3N6am9TNEhLSVRTU0N4cGdNZ3N6UVZ0NHNkSVJDYUQzOFVWaWpZclprYVNlX3h4OGlVcG5WWjRuXzJVMEVlbUZHcXdMWHk0dXJlSl81NUU?oc=5",
+    "isSample": false
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOEhUa2NGR3JuM0J6MGRoUFBWUnZkNGdmUk5SUDQ3QnJ5R0hIdUo4S2RoaFdFTi1pakRoOGpnOWlQQnd2LWZlODVqN1psNFVsYV83NWF1YnV3aV9VX2JYNTAxUXVaQ0dFVWNOMUJTYTN5RkctTTY4UGM3aUhna21hZlhUSFJiWEVH?oc=5",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOEhUa2NGR3JuM0J6MGRoUFBWUnZkNGdmUk5SUDQ3QnJ5R0hIdUo4S2RoaFdFTi1pakRoOGpnOWlQQnd2LWZlODVqN1psNFVsYV83NWF1YnV3aV9VX2JYNTAxUXVaQ0dFVWNOMUJTYTN5RkctTTY4UGM3aUhna21hZlhUSFJiWEVH?oc=5",
+    "title": "Soldier Optronics - Thales",
+    "title_ja": "ソルジャーオプトロニクス - タレス",
+    "source": "Thales Defence",
+    "language": "en",
+    "publishedAt": "2025-09-30T17:29:33+00:00",
+    "category": "機雷",
+    "summary": "Soldier Optronics Thales",
+    "summary_ja": "ソルジャー オプトロニクス タレス",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOEhUa2NGR3JuM0J6MGRoUFBWUnZkNGdmUk5SUDQ3QnJ5R0hIdUo4S2RoaFdFTi1pakRoOGpnOWlQQnd2LWZlODVqN1psNFVsYV83NWF1YnV3aV9VX2JYNTAxUXVaQ0dFVWNOMUJTYTN5RkctTTY4UGM3aUhna21hZlhUSFJiWEVH?oc=5",
+    "isSample": false
+  },
+  {
     "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaGNkS20yRjhkdXg4OW5yc3FEZWN0ckhKV3Fja0ZiSG1QYXg5NzVJeWhjcjNUWDRPU1p6ck1QNE1FbjVGR0JjOW5JcnFqbnBMUEhUcllVOHdPNmdlWms4dkU2clpybDBuQ19valptdWMwbmdaTXFFQWhhUlN0ZTZKc19INGQ3elU?oc=5",
     "articleUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaGNkS20yRjhkdXg4OW5yc3FEZWN0ckhKV3Fja0ZiSG1QYXg5NzVJeWhjcjNUWDRPU1p6ck1QNE1FbjVGR0JjOW5JcnFqbnBMUEhUcllVOHdPNmdlWms4dkU2clpybDBuQ19valptdWMwbmdaTXFFQWhhUlN0ZTZKc19INGQ3elU?oc=5",
     "title": "Ground Master 200 - Thales",
@@ -1943,34 +2027,6 @@
     "summary": "Ground Master 200 Thales",
     "summary_ja": "グランドマスター 200 タレス",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaGNkS20yRjhkdXg4OW5yc3FEZWN0ckhKV3Fja0ZiSG1QYXg5NzVJeWhjcjNUWDRPU1p6ck1QNE1FbjVGR0JjOW5JcnFqbnBMUEhUcllVOHdPNmdlWms4dkU2clpybDBuQ19valptdWMwbmdaTXFFQWhhUlN0ZTZKc19INGQ3elU?oc=5",
-    "isSample": false
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSUJrSU92OWc3dVlGaVF2ZEt6SWx2YnA3TDN2QnZteFRwOVVDYUp2WjA4X0V2X0Jkb3RtRjFac0pTUzZ4am9uWGU1a3VoNWdBVGNJRjVfWVJwckdhanJFLWNVamlSLWZaR1hfbDdUSXh1a3E4ZldMRFYxYno1QldaQWRGQkR1R0FWSmkyZ1NoOA?oc=5",
-    "articleUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSUJrSU92OWc3dVlGaVF2ZEt6SWx2YnA3TDN2QnZteFRwOVVDYUp2WjA4X0V2X0Jkb3RtRjFac0pTUzZ4am9uWGU1a3VoNWdBVGNJRjVfWVJwckdhanJFLWNVamlSLWZaR1hfbDdUSXh1a3E4ZldMRFYxYno1QldaQWRGQkR1R0FWSmkyZ1NoOA?oc=5",
-    "title": "SMART-L Multi Mission - Thales",
-    "title_ja": "SMART-L マルチミッション - タレス",
-    "source": "Thales Defence",
-    "language": "en",
-    "publishedAt": "2025-09-30T12:01:26+00:00",
-    "category": "機雷",
-    "summary": "SMART-L Multi Mission Thales",
-    "summary_ja": "SMART-L マルチミッション タレス",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSUJrSU92OWc3dVlGaVF2ZEt6SWx2YnA3TDN2QnZteFRwOVVDYUp2WjA4X0V2X0Jkb3RtRjFac0pTUzZ4am9uWGU1a3VoNWdBVGNJRjVfWVJwckdhanJFLWNVamlSLWZaR1hfbDdUSXh1a3E4ZldMRFYxYno1QldaQWRGQkR1R0FWSmkyZ1NoOA?oc=5",
-    "isSample": false
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TLWNVU1ltM0p0eG5PczItanJOYmM4VzBtaFlFQkN6ajdUcFhBOERxanFwZkswQnY2aURhRGRXT1pWdnNVdVd6UHNZTmFYWlk0Mnc?oc=5",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TLWNVU1ltM0p0eG5PczItanJOYmM4VzBtaFlFQkN6ajdUcFhBOERxanFwZkswQnY2aURhRGRXT1pWdnNVdVd6UHNZTmFYWlk0Mnc?oc=5",
-    "title": "Worldwide - Thales",
-    "title_ja": "世界中 - タレス",
-    "source": "Thales Defence",
-    "language": "en",
-    "publishedAt": "2025-09-30T05:34:43+00:00",
-    "category": "機雷",
-    "summary": "Worldwide Thales",
-    "summary_ja": "ワールドワイド・タレス",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TLWNVU1ltM0p0eG5PczItanJOYmM4VzBtaFlFQkN6ajdUcFhBOERxanFwZkswQnY2aURhRGRXT1pWdnNVdVd6UHNZTmFYWlk0Mnc?oc=5",
     "isSample": false
   },
   {
@@ -2058,8 +2114,22 @@
     "isSample": false
   },
   {
-    "id": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFBtT3A5VGRIdmJZV2JIcXNuVU14UU55YWxjY2dFNXo1bjZwMkoxd3U4LVRUaWVBNGNYYVZzcnpR?oc=5",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFBtT3A5VGRIdmJZV2JIcXNuVU14UU55YWxjY2dFNXo1bjZwMkoxd3U4LVRUaWVBNGNYYVZzcnpR?oc=5",
+    "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOWtVbklHUjFBQlNETVdwNWxrZ3dldGdyWHFodlR6SE1wYXpxVTdXaGZRYndhSF84Q2FyQ2VMa2ZDRHptU25MS3RsTW9LanlJN3ppWW5XTVhOcVlYTU9OeWFwMTVpeXhkNlpqS3ZJSnc3QWduN2t4bUpsdGVLbUJfaHI2bUVvdGZzeUJ4T3RNNzE5cVlVX0xmOFVtQnNET193MWE3ZTFn?oc=5",
+    "articleUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOWtVbklHUjFBQlNETVdwNWxrZ3dldGdyWHFodlR6SE1wYXpxVTdXaGZRYndhSF84Q2FyQ2VMa2ZDRHptU25MS3RsTW9LanlJN3ppWW5XTVhOcVlYTU9OeWFwMTVpeXhkNlpqS3ZJSnc3QWduN2t4bUpsdGVLbUJfaHI2bUVvdGZzeUJ4T3RNNzE5cVlVX0xmOFVtQnNET193MWE3ZTFn?oc=5",
+    "title": "C++ Software Engineer - Defence Naval Business in Bucharest, 060071 | Software at Thales Group - Thales Careers",
+    "title_ja": "C++ ソフトウェア エンジニア - ブカレストの防衛海軍事業、060071 |タレス グループのソフトウェア - タレスの採用情報",
+    "source": "Thales Defence",
+    "language": "en",
+    "publishedAt": "2024-11-01T15:00:12+00:00",
+    "category": "海上防衛",
+    "summary": "C++ Software Engineer - Defence Naval Business in Bucharest, 060071 | Software at Thales Group Thales Careers",
+    "summary_ja": "C++ ソフトウェア エンジニア - ブカレストの防衛海軍事業、060071 |タレスグループのソフトウェア タレスの採用情報",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOWtVbklHUjFBQlNETVdwNWxrZ3dldGdyWHFodlR6SE1wYXpxVTdXaGZRYndhSF84Q2FyQ2VMa2ZDRHptU25MS3RsTW9LanlJN3ppWW5XTVhOcVlYTU9OeWFwMTVpeXhkNlpqS3ZJSnc3QWduN2t4bUpsdGVLbUJfaHI2bUVvdGZzeUJ4T3RNNzE5cVlVX0xmOFVtQnNET193MWE3ZTFn?oc=5",
+    "isSample": false
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1zNVFkdENnOWdTV2htUllaaVZyQlJNQ2NrUmduaXVqZkxXRFhTY3pvWnV0NkZucFMzSWppS2lBZWtOOU5rUHJSVElyX1Q?oc=5",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1zNVFkdENnOWdTV2htUllaaVZyQlJNQ2NrUmduaXVqZkxXRFhTY3pvWnV0NkZucFMzSWppS2lBZWtOOU5rUHJSVElyX1Q?oc=5",
     "title": "Pioneering sustainable aerospace for a safe and united world - Airbus",
     "title_ja": "安全で統一された世界のための持続可能な航空宇宙の先駆者 - エアバス",
     "source": "Airbus Defence and Space",
@@ -2068,7 +2138,7 @@
     "category": "航空防衛",
     "summary": "Pioneering sustainable aerospace for a safe and united world Airbus",
     "summary_ja": "安全で統一された世界のための持続可能な航空宇宙の先駆者 エアバス",
-    "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFBtT3A5VGRIdmJZV2JIcXNuVU14UU55YWxjY2dFNXo1bjZwMkoxd3U4LVRUaWVBNGNYYVZzcnpR?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1zNVFkdENnOWdTV2htUllaaVZyQlJNQ2NrUmduaXVqZkxXRFhTY3pvWnV0NkZucFMzSWppS2lBZWtOOU5rUHJSVElyX1Q?oc=5",
     "isSample": false
   },
   {
@@ -2111,6 +2181,20 @@
     "summary": "Nashua Careers | ES BAE Systems",
     "summary_ja": "ナシュアのキャリア | ES BAE システムズ",
     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAwVnhmdWhDSjdiRTJHRjVTU2hfN3l1eDdfZkpSQ0VzeTZueEJJeEhOMTlpcTUwdE1sMDVlSmI1ZzJJVlhfZXdIbkxOektDWG9jTGk3dGFnVQ?oc=5",
+    "isSample": false
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJekx5eGdpNWhFM2tQNHFOSGFHNG5XdzQ5Y3JVN2JoN1NMdXNFRDhQR1hmM3IzNmI3U0xqUUJHVENLOEtDNU5VTlhmMjFNVHRtN3JwSkJ3dVQ4Zw?oc=5",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJekx5eGdpNWhFM2tQNHFOSGFHNG5XdzQ5Y3JVN2JoN1NMdXNFRDhQR1hmM3IzNmI3U0xqUUJHVENLOEtDNU5VTlhmMjFNVHRtN3JwSkJ3dVQ4Zw?oc=5",
+    "title": "India - Thales",
+    "title_ja": "インド - タレス",
+    "source": "Thales Defence",
+    "language": "en",
+    "publishedAt": "2014-08-27T03:07:41+00:00",
+    "category": "機雷",
+    "summary": "India Thales",
+    "summary_ja": "インド タレス",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJekx5eGdpNWhFM2tQNHFOSGFHNG5XdzQ5Y3JVN2JoN1NMdXNFRDhQR1hmM3IzNmI3U0xqUUJHVENLOEtDNU5VTlhmMjFNVHRtN3JwSkJ3dVQ4Zw?oc=5",
     "isSample": false
   },
   {
